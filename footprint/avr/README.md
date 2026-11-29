@@ -1,11 +1,11 @@
 # AVR footprint campaign
 
-Install the shared host tool at the version
+Install the shared host tool, replacing `VERSION` with the version
 [`avr.yml`](../../.github/workflows/avr.yml) installs, then run either the
 full or CI-sized campaign:
 
 ```sh
-cargo install krabi-caliper --version <version> --locked --features cli,campaign
+cargo install krabi-caliper --version VERSION --locked --features cli,campaign
 cargo krabi-caliper run rsa-avr
 cargo krabi-caliper run rsa-avr-fast
 ```
