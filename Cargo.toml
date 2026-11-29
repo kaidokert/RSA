@@ -177,7 +177,3 @@ opt-level = 2
 
 [profile.bench]
 debug = true
-
-# Pre-release modmath 0.7. Remove before the next release.
-[patch.crates-io]
-modmath = { git = "https://github.com/kaidokert/modmath-rs", tag = "v0.7.0-alpha.3" }

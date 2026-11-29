@@ -37,7 +37,3 @@ codegen-units = 1
 debug = true
 lto = true
 opt-level = "z"
-
-# Pre-release modmath 0.7. Remove before the next release.
-[patch.crates-io]
-modmath = { git = "https://github.com/kaidokert/modmath-rs", tag = "v0.7.0-alpha.3" }
