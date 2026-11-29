@@ -22,8 +22,8 @@ hash_sha256 = []
 
 [dependencies]
 avr-device = { version = "0.7", features = ["atmega2560", "rt"] }
-krabi-caliper = { version = "0.1.0", features = ["stack", "avr-atmega2560", "ufmt"] }
-fixed-bigint = { version = "0.6.0", default-features = false, features = ["zeroize", "use-unsafe", "cios"] }
+krabi-caliper = { version = "0.4.1", features = ["stack", "avr-atmega2560", "ufmt"] }
+fixed-bigint = { version = "0.7.0", default-features = false, features = ["zeroize", "use-unsafe", "cios"] }
 rsa = { path = "../..", package = "rsa_heapless", default-features = false, features = ["modmath", "pkcs1v15"] }
 sha1 = { version = "0.11.0-rc.5", default-features = false, features = ["oid"] }
 sha2 = { version = "0.11.0-rc.5", default-features = false, features = ["oid"] }
@@ -50,3 +50,10 @@ codegen-units = 1
 debug = true
 lto = true
 opt-level = "z"
+
+# Pre-release validation of the modmath 0.7 dependency wave. Remove before
+# the next release.
+[patch.crates-io]
+const-num-traits = { git = "https://github.com/kaidokert/num-traits", tag = "v0.4.0-alpha.4" }
+fixed-bigint = { git = "https://github.com/kaidokert/fixed-bigint-rs", tag = "v0.7.0-alpha.1" }
+modmath = { git = "https://github.com/kaidokert/modmath-rs", tag = "v0.7.0-alpha.2" }

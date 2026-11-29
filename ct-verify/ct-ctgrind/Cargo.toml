@@ -20,4 +20,4 @@ ct-fixtures = { path = "../ct-fixtures", default-features = false }
 # fixtures' copy too.
 rsa = { path = "../..", package = "rsa_heapless", default-features = false, features = ["ct-declassify"] }
 
-krabi-caliper = { version = "0.2", features = ["ctgrind"] }
+krabi-caliper = { version = "0.4.1", features = ["ctgrind"] }
