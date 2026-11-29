@@ -86,7 +86,7 @@ jobs:
           targets: ${{ matrix.target }}
           components: llvm-tools-preview
       - name: Install krabi-caliper
-        run: cargo install krabi-caliper --version 0.4.1 --locked --features cli,campaign
+        run: cargo install krabi-caliper --version 0.4.2 --locked --features cli,campaign
       - name: Panic-free sign-path audit
         run: |
           cargo krabi-caliper panic-audit \

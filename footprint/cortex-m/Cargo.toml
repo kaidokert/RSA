@@ -27,7 +27,7 @@ hash_sha256 = []
 [dependencies]
 cortex-m = "0.7"
 cortex-m-rt = "0.7"
-krabi-caliper = { version = "0.4.1", features = ["stack", "cortex-m", "semihosting"] }
+krabi-caliper = { version = "0.4.2", features = ["stack", "cortex-m", "semihosting"] }
 cortex-m-semihosting = "0.5"
 panic-semihosting = { version = "0.6", features = ["exit"] }
 
@@ -49,9 +49,6 @@ unexpected_cfgs = { level = "warn", check-cfg = [
     'cfg(thumbv7em)',
 ] }
 
-# Pre-release validation of the modmath 0.7 dependency wave. Remove before
-# the next release.
+# Pre-release modmath 0.7. Remove before the next release.
 [patch.crates-io]
-const-num-traits = { git = "https://github.com/kaidokert/num-traits", tag = "v0.4.0-alpha.4" }
-fixed-bigint = { git = "https://github.com/kaidokert/fixed-bigint-rs", tag = "v0.7.0-alpha.1" }
-modmath = { git = "https://github.com/kaidokert/modmath-rs", tag = "v0.7.0-alpha.2" }
+modmath = { git = "https://github.com/kaidokert/modmath-rs", tag = "v0.7.0-alpha.3" }
