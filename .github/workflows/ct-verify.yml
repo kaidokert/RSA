@@ -50,8 +50,7 @@ jobs:
       - uses: dtolnay/rust-toolchain@master
         with:
           # Pinned so codegen — and the calibrated per-ISA ladder branch
-          # counts — stay deterministic across CI runs. krabi-caliper 0.2
-          # needs 1.88; the library MSRV is unaffected.
+          # counts — stay deterministic across CI runs.
           toolchain: 1.88.0
           targets: ${{ matrix.target }}
           components: llvm-tools-preview
@@ -87,7 +86,7 @@ jobs:
           targets: ${{ matrix.target }}
           components: llvm-tools-preview
       - name: Install krabi-caliper
-        run: cargo install krabi-caliper --version 0.1.0 --features cli,campaign
+        run: cargo install krabi-caliper --version 0.4.2 --locked --features cli,campaign
       - name: Panic-free sign-path audit
         run: |
           cargo krabi-caliper panic-audit \

@@ -41,7 +41,7 @@ pub trait IntegerResize: Sized {
 
 // The vocabulary pair are supertraits: they are the primitives this
 // trait's width/bit-length accessors are defined over, and downstream
-// generic code (modmath 0.6 sizes Montgomery width from the modulus's
+// generic code (modmath sizes Montgomery width from the modulus's
 // own `BitsPrecision`) needs them visible through the bound.
 // `WithPrecision` (construct-at-width) joins them: modmath's
 // width-establishing call graph (`zero_with_precision_of`,
